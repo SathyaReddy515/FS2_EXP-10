@@ -1,0 +1,85 @@
+.app {
+  text-align: center;
+}
+
+.chat-container {
+  background: #1e1e2f;
+  width: 400px;
+  margin: auto;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* Username input */
+.username-input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* Message area */
+.message-list {
+  height: 300px;
+  overflow-y: auto;
+  background: #2c2c3e;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Messages */
+.message {
+  max-width: 70%;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+/* My message */
+.me {
+  background: #4da6ff;
+  color: white;
+  margin-left: auto;
+}
+
+/* Other message */
+.other {
+  background: #444;
+  color: white;
+  margin-right: auto;
+}
+
+.user {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* Input */
+.input-area {
+  display: flex;
+  margin-top: 10px;
+  gap: 8px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.input-area button {
+  background: #4da6ff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.input-area button:hover {
+  background: #1a8cff;
+}
